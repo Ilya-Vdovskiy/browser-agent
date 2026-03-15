@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/browser-profile/
+data/logs/
+data/reports/
+data/screenshots/
+playwright-report/
